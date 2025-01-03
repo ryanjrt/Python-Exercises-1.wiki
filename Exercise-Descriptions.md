@@ -14,7 +14,7 @@
 - Save the tasks to a file so that the to-do list persists when the program restarts.
 - Add a feature to prioritize tasks (e.g., high, medium, low).
 
-#Exercise 3: Weather Forecaster#
+# Exercise 3: Weather Forecaster #
 
 **Context:** Work with APIs to learn about fetching and processing real-world data. This is an essential skill for building practical applications.
 
